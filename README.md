@@ -1,0 +1,1 @@
+V10 — LinkedIn-only contact. Upload index.html, lab/, assets/ and .nojekyll to the root of a public GitHub repository. Settings > Pages > Deploy from a branch > main > / (root). For a custom domain, configure it in Pages settings and update DNS at your registrar. Enable HTTPS once available. Do not upload older releases.
