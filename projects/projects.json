@@ -1,0 +1,182 @@
+[
+  {
+    "title": "AI-assisted engineering lifecycle",
+    "category": "Leadership",
+    "tech": "AI \u00b7 SDLC \u00b7 DevSecOps",
+    "status": "Ongoing",
+    "problem": "Manual quality checks and fragmented workflows slow engineering delivery.",
+    "solution": "Introduced AI-assisted development and automated quality controls throughout the lifecycle.",
+    "value": "Earlier feedback, consistent validation and improved engineering throughput.",
+    "featured": true
+  },
+  {
+    "title": "Intelligent QA and validation platform",
+    "category": "Agentic AI",
+    "tech": "AI tools \u00b7 Virtual machines \u00b7 Script testing",
+    "status": "Project",
+    "problem": "Script correctness requires research and execution, not just static inspection.",
+    "solution": "An end-to-end tool enables AI tools to research, validate and execute scripts in virtual machines to verify behavior and complete QA.",
+    "value": "Repeatable execution-based validation and reduced manual QA effort.",
+    "featured": true
+  },
+  {
+    "title": "Multi-OEM warranty API",
+    "category": "Enterprise integration",
+    "tech": "APIs \u00b7 OEM \u00b7 Asset intelligence",
+    "status": "Project",
+    "problem": "Warranty information is fragmented across hardware manufacturers.",
+    "solution": "Developed an API integration to gather warranty data across OEMs.",
+    "value": "Unified access to warranty information for asset lifecycle decisions.",
+    "featured": true
+  },
+  {
+    "title": "Multi-OEM driver update automation",
+    "category": "Endpoint automation",
+    "tech": "Dell \u00b7 Lenovo \u00b7 HP \u00b7 Windows",
+    "status": "Project",
+    "problem": "Driver maintenance varies across device manufacturers.",
+    "solution": "Automated driver updates across Dell, Lenovo and HP devices.",
+    "value": "Consistent driver maintenance with less manual intervention.",
+    "featured": true
+  },
+  {
+    "title": "Engineering MCP server",
+    "category": "Agentic AI",
+    "tech": "MCP \u00b7 LLMs \u00b7 Knowledge retrieval",
+    "status": "Initiative",
+    "problem": "AI tools need relevant engineering context.",
+    "solution": "Developed an internal MCP server to connect AI tools with engineering knowledge.",
+    "value": "Context-aware engineering assistance.",
+    "featured": true
+  },
+  {
+    "title": "ITSM to intelligent automation",
+    "category": "Agentic AI",
+    "tech": "ITSM \u00b7 PowerShell \u00b7 Bash",
+    "status": "Ongoing",
+    "problem": "Recurring incidents represent potential automation opportunities.",
+    "solution": "Use AI to identify candidate opportunities and generate scripts for engineering review.",
+    "value": "Faster opportunity discovery and candidate development.",
+    "featured": true
+  },
+  {
+    "title": "IDE validation extension",
+    "category": "Developer tooling",
+    "tech": "IDE \u00b7 Validation",
+    "status": "Implemented",
+    "problem": "Late feedback increases rework.",
+    "solution": "Bring automated validation into the editor.",
+    "value": "Earlier detection of authoring issues.",
+    "featured": false
+  },
+  {
+    "title": "Centralized validation workbench",
+    "category": "Developer tooling",
+    "tech": "Quality assurance \u00b7 Automation",
+    "status": "Implemented",
+    "problem": "Disconnected manual checks make bulk validation difficult.",
+    "solution": "Consolidate content checks into a unified automated validation workflow.",
+    "value": "Consistent checks and reduced manual review.",
+    "featured": false
+  },
+  {
+    "title": "AI-assisted security review",
+    "category": "Agentic AI",
+    "tech": "AI \u00b7 Code review \u00b7 Security",
+    "status": "Implemented",
+    "problem": "Manual security reviews can vary in coverage.",
+    "solution": "Apply AI-assisted security analysis to code changes before human review.",
+    "value": "Consistent review coverage and earlier risk identification.",
+    "featured": false
+  },
+  {
+    "title": "Automated change validation",
+    "category": "DevOps",
+    "tech": "CI/CD \u00b7 Quality assurance",
+    "status": "Implemented",
+    "problem": "Inconsistent content can cause downstream defects.",
+    "solution": "Automate integrity and consistency checks on proposed changes.",
+    "value": "Earlier detection of preventable defects.",
+    "featured": false
+  },
+  {
+    "title": "Release quality gates",
+    "category": "DevOps",
+    "tech": "CI/CD \u00b7 Release engineering",
+    "status": "Implemented",
+    "problem": "Unvalidated changes can reach production.",
+    "solution": "Require automated validation before release.",
+    "value": "Consistent enforcement of release quality.",
+    "featured": false
+  },
+  {
+    "title": "Autonomous failure remediation",
+    "category": "Agentic AI",
+    "tech": "AI \u00b7 Observability \u00b7 Remediation",
+    "status": "Roadmap",
+    "problem": "Production failures require investigation and corrective work.",
+    "solution": "Explore AI-assisted failure analysis and proposed fixes for human review.",
+    "value": "Potential reduction in investigation effort.",
+    "featured": false
+  },
+  {
+    "title": "Endpoint self-healing",
+    "category": "Endpoint automation",
+    "tech": "Windows \u00b7 macOS \u00b7 PowerShell \u00b7 Bash",
+    "status": "Project",
+    "problem": "Recurring device issues disrupt users.",
+    "solution": "Develop reusable diagnostic and remediation automations.",
+    "value": "Proactive support and reduced manual intervention.",
+    "featured": false
+  },
+  {
+    "title": "Windows boot diagnostics",
+    "category": "Diagnostics",
+    "tech": "Windows \u00b7 ETW \u00b7 PowerShell",
+    "status": "Project",
+    "problem": "Slow startup requires detailed telemetry.",
+    "solution": "Analyze boot performance through operating system event tracing.",
+    "value": "Better root-cause investigation.",
+    "featured": false
+  },
+  {
+    "title": "macOS management enrolment",
+    "category": "Endpoint automation",
+    "tech": "macOS \u00b7 Jamf \u00b7 Bash",
+    "status": "Project",
+    "problem": "Device management profiles may need renewal.",
+    "solution": "Automate eligible profile renewal workflows.",
+    "value": "Reduced manual intervention.",
+    "featured": false
+  },
+  {
+    "title": "Hardware lifecycle optimization",
+    "category": "Enterprise integration",
+    "tech": "Endpoint analytics \u00b7 Asset management",
+    "status": "Project",
+    "problem": "Refresh decisions require device-level evidence.",
+    "solution": "Use endpoint analytics to support hardware refresh and cost decisions.",
+    "value": "Better-informed lifecycle planning.",
+    "featured": false
+  },
+  {
+    "title": "Energy consumption analytics",
+    "category": "Diagnostics",
+    "tech": "Windows \u00b7 SRUM \u00b7 PowerShell",
+    "status": "Project",
+    "problem": "Energy usage requires device telemetry.",
+    "solution": "Retrieve and analyze operating system energy consumption data.",
+    "value": "Improved visibility into energy usage.",
+    "featured": false
+  },
+  {
+    "title": "Secure delivery modernization",
+    "category": "DevOps",
+    "tech": "Code signing \u00b7 CI/CD",
+    "status": "Initiative",
+    "problem": "Secure software delivery requires maintainable workflows.",
+    "solution": "Modernize signing and publishing workflows.",
+    "value": "Maintainable secure delivery processes.",
+    "featured": false
+  }
+]
